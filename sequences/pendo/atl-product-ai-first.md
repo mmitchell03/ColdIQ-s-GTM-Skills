@@ -1,7 +1,7 @@
 # ATL Product — AI-First Track
 **Persona:** CPO / VP Product  
 **Qualification signal:** Company has publicly deployed AI features or agents (job postings, press releases, product announcements)  
-**Core angle:** You're shipping AI fast — but can you prove it's working? Agent Analytics + behavioral data show which features drive retention vs. churn.
+**Core angle:** You're shipping AI fast — but can you prove it's working? Which of your AI investments are driving renewals, and which ones are heading toward a difficult conversation at contract time?
 
 ---
 
@@ -28,15 +28,15 @@
 
 {{firstName}},
 
-Most product leaders I talk to are shipping AI faster than users are adopting it. The features are live — the question is whether anyone's extracting real value from them.
+Most product leaders I talk to are shipping AI faster than users are adopting it. The ones getting caught at renewal can't answer which AI investments drove value — and which ones created quiet churn risk.
 
-Pendo tracks behavioral data across 350+ deployed AI agents and 2.5M weekly prompts. We can show which features drive retention and which ones are creating silent churn risk.
+Pendo tells you before your customers do.
 
 Open to seeing what that looks like for {{company}}?
 
 [Name]
 
-> **Word count:** ~67 | **CTA type:** open question
+> **Word count:** ~55 | **CTA type:** open question | **ATL rule:** outcome language only — no product features, no operational detail
 
 ---
 
@@ -56,17 +56,17 @@ Targeting AI feature adoption at {{company}} — worth connecting.
 |------|--------|
 | Pattern interrupt | "Hey {{firstName}}, [Name] from Pendo — catching you cold." |
 | Earn permission | "30 seconds?" |
-| Relevance | "I work with product leaders at companies shipping AI features — specifically the gap between shipping them and knowing whether users are actually adopting them." |
-| Social proof | "Canva's product team used us to cut time-to-first-value on their AI tools by 30% in the quarter post-launch." |
-| Open question | "Is measuring AI feature adoption something you're actively trying to solve?" |
+| Relevance | "I work with product leaders trying to figure out which of their AI investments are actually driving renewals and which ones are becoming a liability at contract time." |
+| Social proof | "Canva's product team used us to close that gap — and changed how they talked about AI ROI at board level. [verify: customer + result]" |
+| Open question | "Is that a conversation happening at {{company}} right now?" |
 
 ---
 
 ## Day 3 — Voicemail
 
-"{{firstName}}, [Name] from Pendo. I work with product leaders on one question: are users actually adopting your AI features, or just clicking once and dropping off? Sending you something specific. Speak soon."
+"{{firstName}}, [Name] from Pendo. I work with product leaders on one question: which of your AI investments are actually driving renewals, and which ones are your customers going to ask about at contract time? Sending you something specific. Speak soon."
 
-> **~25 words / ~15 seconds | Ends without "Talk soon" — just trails into action**
+> **~33 words / ~18 seconds | Strategic framing — no product feature language**
 
 ---
 
@@ -74,15 +74,15 @@ Targeting AI feature adoption at {{company}} — worth connecting.
 
 {{firstName}},
 
-The bigger risk isn't users ignoring your AI features — it's users trying them once, getting no value, and quietly disengaging. That doesn't show up in your activation metrics.
+The accounts that churn usually look healthy right up until renewal. Normal logins, some activity — just not on the AI features that were supposed to justify the contract value.
 
-Okta's product team caught this early. In-app guidance reduced AI feature abandonment by 38% in Q3 — no engineering sprint required.
+Okta caught that pattern 90 days before it became a problem and changed how they positioned AI at renewal. [verify: customer + result]
 
 10 minutes this week?
 
 [Name]
 
-> **Word count:** ~60 | **CTA type:** specific time ask | **No transitional opener phrase**
+> **Word count:** ~62 | **CTA type:** specific time ask | **ATL rule:** lead with business outcome, not mechanism | **No transitional opener phrase**
 
 ---
 
@@ -90,44 +90,44 @@ Okta's product team caught this early. In-app guidance reduced AI feature abando
 
 **Goal:** Skip the permission step — they've seen your name. Lead with the direct question.
 
-"{{firstName}}, [Name] from Pendo. I emailed twice — calling because I want to ask one thing: do you have a way to measure whether your AI features are driving retention or just engagement? That's usually the gap. If you've already solved it, tell me how. If not, worth 15 minutes."
+"{{firstName}}, [Name] from Pendo. I emailed twice — calling because I want to ask one thing: do you have a way to know which AI features are driving renewals versus which ones are going to get called out at contract time? That's usually the gap. If you've already solved it, tell me how. If not, worth 15 minutes."
 
-> **Directness level:** Higher than Day 3. No permission ask. One question, stated bluntly.
+> **Directness level:** Higher than Day 3. No permission ask. Strategic question.**
 
 ---
 
 ## Day 7 — Voicemail
 
-"{{firstName}}, [Name] from Pendo. Quick question I wanted to ask: are you measuring AI feature success at retention or just usage? Big difference. I'll send you something that breaks down why it matters."
+"{{firstName}}, [Name] from Pendo. Quick question: are you measuring your AI investments by renewal outcomes, or by usage metrics? Different answer, different risk. I'll send you something that breaks down why it matters."
 
-> **~25 words / ~15 seconds | Different structure from Day 3 VM — leads with question, not intro**
+> **~28 words / ~17 seconds | Strategic question — different structure from Day 3 VM**
 
 ---
 
 ## Day 9 — LinkedIn Message
 
-Saw you've been expanding your AI product team. Curious — are you measuring AI feature adoption at the session level, or working from aggregate metrics? Makes a significant difference in what you build next.
+Saw you've been expanding your AI product team. Curious — do you have a clear read on which AI features are driving renewal conversations and which ones are becoming liabilities at contract time? Makes a significant difference in what you build next.
 
-> **Lead with observation, end with a question. No pitch. No CTA beyond curiosity.**
+> **Lead with observation, end with a question. No pitch. No product language.**
 
 ---
 
 ## Day 12 — Email 3 (New thread, new subject)
 
 **Framework:** Case Study Reference  
-**Subject:** How Lattice solved AI onboarding
+**Subject:** How Lattice solved AI ROI at renewal
 
 {{firstName}},
 
-Lattice's product team had this exact problem: users were clicking into AI features during trials but dropping off before the first meaningful action. No engineering sprint could fix what they couldn't measure.
+Lattice had AI features customers weren't adopting — and no clear read on which ones were hurting renewal performance until it was too late to do anything about it. [verify: customer]
 
-They used Pendo session data to find the drop-off point, rebuilt the in-app flow, and reduced abandonment by 35%.
+Pendo closed that gap. They started seeing retention risk on their AI product tier 90 days early — and changed the renewal conversation entirely. [verify: result + metric]
 
 Worth a quick look at how they structured it?
 
 [Name]
 
-> **Word count:** ~68 | **CTA type:** "worth a look" — different from previous two emails
+> **Word count:** ~68 | **CTA type:** "worth a look" | **ATL rule:** business outcome (retention risk, renewal conversation), not product mechanism
 
 ---
 
@@ -135,7 +135,7 @@ Worth a quick look at how they structured it?
 
 **Goal:** Most direct call. No preamble. Name, one sentence, ask.
 
-"{{firstName}}, [Name] from Pendo. Last call. If AI feature adoption is a Q2 priority — 15 minutes with me is worth your time. If it's not, I'll stop. Which is it?"
+"{{firstName}}, [Name] from Pendo. Last call. If knowing which AI investments are driving renewals is a Q2 priority — 15 minutes with me is worth your time. If it's not, I'll stop. Which is it?"
 
 > **Directness level:** Maximum. No permission. No setup. Binary choice.**
 
@@ -143,9 +143,9 @@ Worth a quick look at how they structured it?
 
 ## Day 15 — Voicemail
 
-"{{firstName}}, [Name]. Final message. If proving AI ROI to your board is on the list this quarter, I can help — 10 minutes. That's it."
+"{{firstName}}, [Name]. Final message. If proving AI ROI at the board level is on the list this quarter, I can help — 10 minutes. That's it."
 
-> **~20 words / ~12 seconds | Shortest voicemail in the sequence — escalation through brevity**
+> **~22 words / ~13 seconds | Shortest voicemail — escalation through brevity**
 
 ---
 
@@ -163,17 +163,3 @@ If AI adoption isn't a Q2 focus, bad timing happens. If it is and you've just be
 [Name]
 
 > **Word count:** ~30 | **CTA type:** passive — leaves door open without asking for anything
-
----
-
-## Verification Checklist
-
-- [ ] Every email under 90 words
-- [ ] No CTA format repeated twice in sequence
-- [ ] Email 2 has no transitional opener phrase
-- [ ] Day 7 call skips permission step vs Day 3
-- [ ] Day 15 call is shortest and most direct
-- [ ] Each voicemail has a different structure
-- [ ] LinkedIn request under 15 words, no "Happy to connect."
-- [ ] Personality/cheekiness present in Day 7 call + Day 19
-- [ ] Would you respond to this if you received it?

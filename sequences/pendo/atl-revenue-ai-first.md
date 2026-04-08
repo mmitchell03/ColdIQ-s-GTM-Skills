@@ -1,7 +1,7 @@
 # ATL Revenue — AI-First Track
 **Persona:** CRO / VP Customer Success  
 **Qualification signal:** Company has deployed AI features to customers; persona owns renewal rate, NRR, or CS strategy  
-**Core angle:** Customers who never adopted your AI features are heading to renewal. They'll ask where the ROI is — and your CSMs won't have the data to answer. Pendo Predict surfaces that disengagement 90 days early.
+**Core angle:** Your customers are heading to renewal unable to answer "where's the AI ROI?" — and your team doesn't know it yet. Pendo Predict surfaces that risk before the conversation gets awkward.
 
 ---
 
@@ -30,13 +30,13 @@
 
 Companies shipping AI features to customers are seeing a new pattern: accounts adopt during onboarding, disengage from AI tools within 90 days, then come to renewal asking where the ROI is.
 
-Pendo Predict surfaces that disengagement before your CSM learns about it from the customer.
+Pendo Predict surfaces that disengagement before your team learns about it from the customer.
 
 Open to seeing what that looks like?
 
 [Name]
 
-> **Word count:** ~60 | **CTA type:** open question — vague but intrigue-first
+> **Word count:** ~58 | **CTA type:** open question — vague but intrigue-first | **ATL rule:** strategic risk framing, no product details
 
 ---
 
@@ -54,17 +54,17 @@ Working on AI-driven retention at {{company}} — your CS focus caught my attent
 |------|--------|
 | Pattern interrupt | "{{firstName}}, [Name] from Pendo — catching you cold." |
 | Earn permission | "30 seconds?" |
-| Relevance | "I work with revenue leaders at SaaS companies selling AI features — specifically the churn risk from customers who don't adopt them before renewal." |
-| Social proof | "Zendesk's CS org used predictive scoring to intervene with at-risk accounts 90 days earlier than they normally would." |
+| Relevance | "I work with revenue leaders at SaaS companies selling AI features — specifically the churn risk from customers who never adopted them before renewal comes up." |
+| Social proof | "Zendesk's CS org used Pendo Predict to get ahead of that risk — intervening with at-risk accounts 90 days earlier than they normally would. [verify: customer + result]" |
 | Open question | "Is that conversation already happening at {{company}}?" |
 
 ---
 
 ## Day 3 — Voicemail
 
-"{{firstName}}, [Name] from Pendo. Quick question — how are your CSMs currently flagging accounts with low AI adoption before renewal? Sending you a specific example. Worth a minute."
+"{{firstName}}, [Name] from Pendo. Quick question — how confident is your team that you'll see low AI adoption before a customer brings it up at renewal? That's usually where the gap is. Sending you a specific example. Worth a minute."
 
-> **~27 words / ~16 seconds | Ends with action, not a closing phrase**
+> **~35 words / ~20 seconds | Strategic confidence question — no product language**
 
 ---
 
@@ -72,15 +72,15 @@ Working on AI-driven retention at {{company}} — your CS focus caught my attent
 
 {{firstName}},
 
-The thing that's hard to see: your churned accounts often had decent overall adoption — just not of the features that were supposed to justify the contract.
+The thing that's hard to see: your churned accounts often had decent overall adoption — just not on the AI features that were supposed to justify the contract.
 
-Loom's CS team used Pendo to segment renewal conversations by AI adoption tier. QBR prep time dropped 40%, and CSMs stopped walking in blind.
+Loom's CS team stopped going into renewal conversations blind — AI adoption became part of the value story, not a gap in it. [verify: customer + result]
 
 10 minutes to walk through how they built it?
 
 [Name]
 
-> **Word count:** ~65 | **CTA type:** specific time ask with specific outcome | **No transitional opener phrase**
+> **Word count:** ~63 | **CTA type:** specific time ask | **ATL rule:** outcome framing — no QBR prep time, no operational detail | **No transitional opener phrase**
 
 ---
 
@@ -96,17 +96,17 @@ Loom's CS team used Pendo to segment renewal conversations by AI adoption tier. 
 
 ## Day 7 — Voicemail
 
-"{{firstName}}, [Name] from Pendo. One question: are your CSMs working off AI adoption data or general health scores? Different result. I'll send you something on it."
+"{{firstName}}, [Name] from Pendo. One question: how confident are you in your renewal projections for accounts that haven't fully adopted your AI product tier? That's usually the gap. I'll send you something on it."
 
-> **~25 words / ~15 seconds | Leads with binary question — different from Day 3 VM**
+> **~30 words / ~18 seconds | Strategic confidence question — removes operational "health scores" framing**
 
 ---
 
 ## Day 9 — LinkedIn Message
 
-I'll be direct — I work with CS leaders trying to make AI adoption part of the renewal story, not a gap in it. Zendesk, Loom, and Highspot have all tackled this with Pendo. Worth a look at what they built?
+I'll be direct — I work with CS leaders trying to make AI adoption part of the renewal story, not a gap in it. Zendesk, Loom, and Highspot have all tackled this with Pendo. [verify: customers] Worth a look at what they built?
 
-> **Self-aware opener. Specific proof by name. Ends with genuine CTA.**
+> **Self-aware opener. Named proof. Ends with genuine CTA.**
 
 ---
 
@@ -117,15 +117,15 @@ I'll be direct — I work with CS leaders trying to make AI adoption part of the
 
 {{firstName}},
 
-Highspot's CS leadership faced this directly: accounts were adopting their platform, but not their newest AI-powered features. At renewal, customers were asking why they should keep paying for AI they weren't using.
+Highspot's CS leadership faced this directly: accounts were adopting their platform, but not their AI-powered features. At renewal, customers were asking why they should keep paying for AI they weren't using. [verify: customer]
 
-They tied Pendo health scores to AI adoption. CSMs now flag and intervene 90 days before renewal — not after the call.
+They used Pendo to make AI adoption part of the renewal story — and started seeing at-risk accounts 90 days before the conversation. [verify: result + metric]
 
 Worth comparing notes on how they structured it?
 
 [Name]
 
-> **Word count:** ~72 | **CTA type:** "comparing notes" — collaborative framing, different from prior emails
+> **Word count:** ~72 | **CTA type:** "comparing notes" — collaborative framing | **ATL rule:** strategic outcome (early risk signal, renewal narrative) — no operational mechanism
 
 ---
 
@@ -141,9 +141,9 @@ Worth comparing notes on how they structured it?
 
 ## Day 15 — Voicemail
 
-"{{firstName}}, [Name]. Final message. If AI churn risk is something your team is trying to get ahead of — the answer's in the email. My number's there too."
+"{{firstName}}, [Name]. Final message. If AI churn risk is something your team is trying to get ahead of this quarter — the answer's in the email. My number's there too."
 
-> **~25 words / ~15 seconds | References the email, doesn't repeat it**
+> **~27 words / ~16 seconds | Strategic framing — references the email, doesn't repeat it**
 
 ---
 
@@ -161,17 +161,3 @@ If AI adoption becomes part of your renewal strategy conversation this quarter, 
 [Name]
 
 > **Word count:** ~38 | **Tone: warm. No guilt. Leaves door open with a reframe.**
-
----
-
-## Verification Checklist
-
-- [ ] Every email under 90 words
-- [ ] No CTA format repeated twice in sequence (open question → time ask → compare notes → passive)
-- [ ] Email 2 has no transitional opener phrase
-- [ ] Day 7 call references prior contact and uses a confidence question
-- [ ] Day 15 call is shortest and most direct
-- [ ] Each voicemail has a different structure
-- [ ] LinkedIn request under 15 words, no "Happy to connect."
-- [ ] Personality in Day 9 LinkedIn ("I'll be direct") and Day 19 breakup ("timing more than relevance")
-- [ ] Would you respond to this if you received it?

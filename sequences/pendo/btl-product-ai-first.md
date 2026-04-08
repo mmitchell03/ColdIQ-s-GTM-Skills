@@ -30,7 +30,7 @@
 
 Every time a SaaS team ships an AI feature, support volume spikes 20–30% in the first 30 days. Users hit confusion, your team scrambles, and adoption metrics lag for weeks.
 
-Pendo in-app guidance cuts that cycle. SkuVault reduced AI feature support tickets by 40% after their last release — without any engineering work.
+Pendo in-app guidance cuts that cycle. SkuVault reduced AI feature support tickets by [verify: X]% after their last release — without any engineering work. [verify: customer]
 
 Want to see how their flow is built?
 
@@ -55,7 +55,7 @@ Building AI feature onboarding workflows — your work at {{company}} looks rele
 | Pattern interrupt | "Hey {{firstName}}, [Name] from Pendo." |
 | Earn permission | "Got a minute?" |
 | Relevance | "I work with product teams who ship AI features — specifically the support and adoption drop-off that hits right after launch." |
-| Social proof | "SkuVault's team used in-app guidance to cut post-launch support tickets by 40%." |
+| Social proof | "SkuVault's team used in-app guidance to cut post-launch support tickets by [verify: X]%. [verify: customer]" |
 | Open question | "Is that pattern something you're dealing with at {{company}}?" |
 
 ---
@@ -119,7 +119,7 @@ Noticed {{company}} launched [AI feature/product]. Curious — are you seeing st
 
 Toast's product team ran into this with their AI recommendation engine — users were activating but never completing the first meaningful action. Nobody knew where the friction was.
 
-Session analytics helped them find the exact point. They patched the in-app flow and improved Day-7 retention by 28%.
+Session analytics helped them find the exact point. They patched the in-app flow and improved Day-7 retention by [verify: X]%. [verify: customer]
 
 Worth 15 minutes to see if the same applies at {{company}}?
 

@@ -30,7 +30,7 @@
 
 Most CS managers I talk to spend 3–4 hours prepping for each QBR, mostly pulling usage data manually — and even then, AI feature adoption is usually the one blind spot they can't fill.
 
-Pendo surfaces that data automatically. Brex's CS team cut QBR prep time in half after rollout.
+Pendo surfaces that data automatically. [Company — verify: CS/QBR use case] cut QBR prep time in half after rollout. [verify: customer + result]
 
 Open to a 15-minute look?
 
@@ -55,7 +55,7 @@ Onboarding customers to new AI features — relevant work you're doing at {{comp
 | Pattern interrupt | "Hey {{firstName}}, [Name] from Pendo." |
 | Earn permission | "30 seconds?" |
 | Relevance | "I work with CS managers trying to show customers value from AI features — specifically the ones customers don't naturally find on their own." |
-| Social proof | "Brex's CS team used Pendo in-app guides to cut AI feature onboarding time by 60%." |
+| Social proof | "[Company — verify: CS AI onboarding use case] used Pendo in-app guides to cut AI feature onboarding time by [verify: X]%." |
 | Open question | "Is that something your team is dealing with right now?" |
 
 ---
@@ -113,13 +113,13 @@ Curious — when customers aren't adopting AI features, how does your team typic
 ## Day 12 — Email 3 (New thread, new subject)
 
 **Framework:** Case Study Reference  
-**Subject:** How Verkada rebuilt AI onboarding for customers
+**Subject:** How [Company] rebuilt AI onboarding for customers
 
 {{firstName}},
 
-Verkada's CS team had a familiar problem: customers were excited about AI features during sales, then fell off within 30 days. CSMs only found out at renewal.
+[Company — verify: CS AI onboarding use case]'s CS team had a familiar problem: customers were excited about AI features during sales, then fell off within 30 days. CSMs only found out at renewal. [verify: customer]
 
-They used Pendo in-app guides and usage health scores to flip that. Time-to-first-value dropped 45%, and CSMs went from reactive to proactive.
+They used Pendo in-app guides and usage health scores to flip that. Time-to-first-value dropped [verify: X]%, and CSMs went from reactive to proactive. [verify: customer]
 
 Worth a quick demo?
 

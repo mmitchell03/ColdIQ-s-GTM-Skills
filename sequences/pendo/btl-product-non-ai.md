@@ -30,7 +30,7 @@
 
 Most product teams I work with have the same onboarding gap: new users need 3–4 weeks to hit first meaningful value. Every week of delay is churn risk baked in from day one.
 
-Pendo in-app guides cut that window. LastPass reduced time-to-activation by 38% — no engineering resources required.
+Pendo in-app guides cut that window. LastPass reduced time-to-activation by [verify: X]% — no engineering resources required. [verify: customer]
 
 Worth seeing how their flow is built?
 
@@ -55,7 +55,7 @@ Improving feature adoption and onboarding — interested in your setup at {{comp
 | Pattern interrupt | "Hey {{firstName}}, [Name] from Pendo." |
 | Earn permission | "Two minutes?" |
 | Relevance | "I work with product teams on cutting the time it takes new users to hit their first meaningful outcome." |
-| Social proof | "LastPass used Pendo in-app guides to cut activation time by 38% — no engineering work required." |
+| Social proof | "LastPass used Pendo in-app guides to cut activation time by [verify: X]% — no engineering work required. [verify: customer]" |
 | Open question | "Is time-to-first-value something you're actively trying to reduce right now?" |
 
 ---
@@ -74,7 +74,7 @@ Improving feature adoption and onboarding — interested in your setup at {{comp
 
 The harder part: most users who get stuck don't file a support ticket — they just stop trying. No signal, no feedback. They churn, and you find out from your 30-day retention number.
 
-SkuVault found 3 drop-off points they didn't know existed using session-level funnel analytics. Fixed all three in one sprint.
+SkuVault found 3 drop-off points they didn't know existed using session-level funnel analytics. Fixed all three in one sprint. [verify: customer + result]
 
 Worth a quick look?
 
@@ -119,7 +119,7 @@ Reached out a couple times — I'll keep it short. I help product teams see exac
 
 Loom's product team was seeing decent activation numbers — but new users weren't completing their first workflow. They didn't know where drop-off was happening until they looked at session-level data.
 
-Pendo analytics identified two friction points. They patched both. 30-day retention improved by 22%.
+Pendo analytics identified two friction points. They patched both. 30-day retention improved by [verify: X]%. [verify: customer]
 
 Worth 15 minutes to see what that looks like for {{company}}?
 

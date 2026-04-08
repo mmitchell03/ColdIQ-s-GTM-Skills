@@ -30,7 +30,7 @@
 
 Most CS managers I talk to spend 3–5 hours per account prepping for QBRs — manually pulling usage data from multiple tools, trying to stitch together a story.
 
-Pendo puts that data in one dashboard. LastPass's CS team cut QBR prep time by 50%.
+Pendo puts that data in one dashboard. LastPass's CS team cut QBR prep time by [verify: X]%. [verify: customer + CS use case]
 
 Worth a 15-minute look?
 
@@ -57,7 +57,7 @@ CS operations and customer health tracking — your role at {{company}} caught m
 | Pattern interrupt | "Hey {{firstName}}, [Name] from Pendo — quick question." |
 | Earn permission | "How long does it take your team to prep for a QBR right now?" |
 | Relevance | "I work with CS managers on cutting that time significantly — without losing the quality of the conversation." |
-| Social proof | "LastPass's team went from 4 hours per account to under 90 minutes." |
+| Social proof | "LastPass's team went from 4 hours per account to under 90 minutes. [verify: customer + CS use case]" |
 | Open question | "Is that worth 15 minutes to explore?" |
 
 ---
@@ -76,7 +76,7 @@ CS operations and customer health tracking — your role at {{company}} caught m
 
 The harder part isn't prep time — it's knowing which customers are at risk before they tell you.
 
-Verkada's CS team built automated health scores in Pendo. At-risk accounts are flagged 90 days before renewal, not 30. CSMs stopped being surprised.
+[Company — verify: CS health score use case]'s CS team built automated health scores in Pendo. At-risk accounts are flagged 90 days before renewal, not 30. CSMs stopped being surprised. [verify: customer + result]
 
 Open to a quick demo?
 
@@ -115,13 +115,13 @@ Curious — when you're managing a large book of business, how do you prioritize
 ## Day 12 — Email 3 (New thread, new subject)
 
 **Framework:** Case Study Reference  
-**Subject:** How Sage's CS team scaled across 150+ accounts
+**Subject:** How [Company]'s CS team scaled across 150+ accounts
 
 {{firstName}},
 
-Sage's CS team was managing 150+ accounts across three CSMs. QBRs were inconsistent, and at-risk accounts often went unnoticed until 30 days before renewal.
+[Company — verify: CS scale use case]'s CS team was managing 150+ accounts across three CSMs. QBRs were inconsistent, and at-risk accounts often went unnoticed until 30 days before renewal. [verify: customer]
 
-They moved to Pendo-powered health scoring. Each CSM now works from a prioritized dashboard. Churn dropped 18% in the first two quarters.
+They moved to Pendo-powered health scoring. Each CSM now works from a prioritized dashboard. Churn dropped [verify: X]% in the first two quarters.
 
 Worth 15 minutes to see how they built it?
 
