@@ -28,15 +28,15 @@
 
 {{firstName}},
 
-Most product leaders I talk to are shipping AI faster than users are adopting it. The ones getting caught at renewal can't answer which AI investments drove value — and which ones created quiet churn risk.
+Shipping AI fast is one thing. Knowing which features are actually driving renewals is another.
 
-Pendo tells you before your customers do.
+That gap usually shows up at contract time — when a customer asks where the ROI is. Pendo closes it 90 days early.
 
-Open to seeing what that looks like for {{company}}?
+15 min to see what that looks like?
 
 [Name]
 
-> **Word count:** ~55 | **CTA type:** open question | **ATL rule:** outcome language only — no product features, no operational detail
+> **Word count:** ~45 | **CTA type:** direct time ask | **ATL rule:** outcome language only — no product features, no operational detail
 
 ---
 
@@ -74,7 +74,7 @@ Targeting AI feature adoption at {{company}} — worth connecting.
 
 {{firstName}},
 
-The accounts that churn usually look healthy right up until renewal. Normal logins, some activity — just not on the AI features that were supposed to justify the contract value.
+The accounts that churn usually look healthy right up until renewal. Normal logins, some activity. Just not on the AI features that were supposed to justify the contract value.
 
 Okta caught that pattern 90 days before it became a problem and changed how they positioned AI at renewal. [verify: customer + result]
 
@@ -119,11 +119,11 @@ Saw you've been expanding your AI product team. Curious — do you have a clear 
 
 {{firstName}},
 
-Lattice had AI features customers weren't adopting — and no clear read on which ones were hurting renewal performance until it was too late to do anything about it. [verify: customer]
+Lattice had AI features customers weren't adopting. No clear read on which ones were hurting renewal performance until it was too late. [verify: customer]
 
-Pendo closed that gap. They started seeing retention risk on their AI product tier 90 days early — and changed the renewal conversation entirely. [verify: result + metric]
+Pendo closed that gap. They started seeing retention risk 90 days early and changed the renewal conversation entirely. [verify: result + metric]
 
-Worth a quick look at how they structured it?
+Worth a look?
 
 [Name]
 

@@ -28,15 +28,15 @@
 
 {{firstName}},
 
-Most product teams I work with have the same onboarding gap: new users need 3–4 weeks to hit first meaningful value. Every week of delay is churn risk baked in from day one.
+How long does it take a new user at {{company}} to hit their first meaningful outcome?
 
-Pendo in-app guides cut that window. LastPass reduced time-to-activation by [verify: X]% — no engineering resources required. [verify: customer]
+Every week over two is churn baked in from day one. LastPass cut that window by [verify: X]% with Pendo in-app guides. No engineering sprint required. [verify: customer]
 
-Worth seeing how their flow is built?
+Worth seeing how?
 
 [Name]
 
-> **Word count:** ~62 | **CTA type:** see how it works (specific)
+> **Word count:** ~52 | **CTA type:** see how it works (specific)
 
 ---
 
@@ -72,7 +72,7 @@ Improving feature adoption and onboarding — interested in your setup at {{comp
 
 {{firstName}},
 
-The harder part: most users who get stuck don't file a support ticket — they just stop trying. No signal, no feedback. They churn, and you find out from your 30-day retention number.
+The harder part: users who get stuck don't file a ticket. They just stop trying. No signal, no feedback. You find out from your 30-day retention number.
 
 SkuVault found 3 drop-off points they didn't know existed using session-level funnel analytics. Fixed all three in one sprint. [verify: customer + result]
 
@@ -117,11 +117,11 @@ Reached out a couple times — I'll keep it short. I help product teams see exac
 
 {{firstName}},
 
-Loom's product team was seeing decent activation numbers — but new users weren't completing their first workflow. They didn't know where drop-off was happening until they looked at session-level data.
+Loom's product team had decent activation numbers. But new users weren't completing their first workflow. Nobody knew where drop-off was until they looked at session-level data. [verify: customer]
 
-Pendo analytics identified two friction points. They patched both. 30-day retention improved by [verify: X]%. [verify: customer]
+Pendo analytics identified two friction points. They patched both. 30-day retention improved by [verify: X]%. [verify: result]
 
-Worth 15 minutes to see what that looks like for {{company}}?
+Worth 15 min?
 
 [Name]
 

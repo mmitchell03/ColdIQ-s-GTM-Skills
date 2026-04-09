@@ -28,15 +28,15 @@
 
 {{firstName}},
 
-Most CS managers I talk to spend 3–4 hours prepping for each QBR, mostly pulling usage data manually — and even then, AI feature adoption is usually the one blind spot they can't fill.
+QBR prep usually runs 3–4 hours per account. Most of that is manual data pulls. And AI feature adoption is still the blind spot you can't fill.
 
-Pendo surfaces that data automatically. [Company — verify: CS/QBR use case] cut QBR prep time in half after rollout. [verify: customer + result]
+Pendo surfaces that data automatically. [Company — verify: CS/QBR use case] cut prep time in half after rollout. [verify: customer + result]
 
-Open to a 15-minute look?
+15-minute look?
 
 [Name]
 
-> **Word count:** ~63 | **CTA type:** specific time ask with "look" framing
+> **Word count:** ~48 | **CTA type:** direct time ask
 
 ---
 
@@ -72,7 +72,7 @@ Onboarding customers to new AI features — relevant work you're doing at {{comp
 
 {{firstName}},
 
-Worth knowing: the customers who churn usually had normal logins on core features — they just never clicked into the AI tools. Nobody flagged it.
+Worth knowing: churned accounts usually had normal logins on core features. They just never clicked into the AI tools. Nobody flagged it.
 
 Zendesk's CS team built health scores specifically around AI feature usage. Changed how they run QBRs — CSMs started showing up with data, not assumptions.
 

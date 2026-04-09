@@ -28,15 +28,15 @@
 
 {{firstName}},
 
-As a product leader, you're making build-vs-cut decisions every quarter. Without a clear read on which features are actually driving renewals, it's educated guessing.
+Build-vs-cut decisions happen every quarter. Without a clear read on which features are actually driving renewals, it's educated guessing.
 
-Cox Automotive used Pendo to answer that question at the roadmap level — and changed how they talked about product investment with the board. [verify: customer + result]
+Cox Automotive used Pendo to answer that at the roadmap level and changed how they talked about product investment with the board. [verify: customer + result]
 
-Open to a quick look at how they did it?
+Worth a look at how they did it?
 
 [Name]
 
-> **Word count:** ~63 | **CTA type:** "quick look" framing | **ATL rule:** board-level outcome, no product feature language
+> **Word count:** ~55 | **CTA type:** "worth a look" framing | **ATL rule:** board-level outcome, no product feature language
 
 ---
 
@@ -72,7 +72,7 @@ Roadmap prioritization and retention analytics — relevant territory for {{comp
 
 {{firstName}},
 
-The other piece: it's not just knowing which features drive retention. It's being able to show the board that the roadmap is connected to revenue — not just usage.
+The other piece: it's not just knowing which features drive retention. It's showing the board that the roadmap is connected to revenue. Not just usage.
 
 Okta's product team used Pendo to build that narrative for exec reporting. Roadmap debates with leadership dropped significantly. [verify: customer + result]
 
@@ -119,7 +119,7 @@ Three touchpoints in now — I'll be direct. I help product leaders connect road
 
 Coupa's product team was in a familiar spot: features being built, board asking for ROI, no clean way to connect the two. [verify: customer]
 
-They used Pendo to connect product investment to renewal outcomes. Board conversations changed — roadmap decisions stopped being debates and started coming with data. [verify: result + metric]
+They used Pendo to connect product investment to renewal outcomes. Board conversations changed. Roadmap decisions stopped being debates and started coming with data. [verify: result + metric]
 
 Worth 15 minutes to walk through their approach?
 

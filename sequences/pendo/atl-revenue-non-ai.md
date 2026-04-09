@@ -28,15 +28,15 @@
 
 {{firstName}},
 
-B2B SaaS companies with NRR below 110% usually have the same gap: customers aren't using the features that correlate with renewal, and the CS team doesn't know until it's too late to do anything about it.
+If NRR is below 110%, the gap is usually the same: customers aren't using the features that correlate with renewal. Your CS team doesn't know until it's too late.
 
-Highspot used Pendo to close that gap — and improved NRR by [verify: X] points in two quarters. [verify: customer + result]
+Highspot used Pendo to close that gap and improved NRR by [verify: X] points in two quarters. [verify: customer + result]
 
-Worth a conversation?
+Worth a call?
 
 [Name]
 
-> **Word count:** ~63 | **CTA type:** open question — "worth a conversation" (low-commitment entry) | **ATL rule:** NRR/revenue outcome framing
+> **Word count:** ~55 | **CTA type:** direct ask | **ATL rule:** NRR/revenue outcome framing
 
 ---
 
@@ -72,9 +72,9 @@ Retention analytics and CS strategy — your work at {{company}} looks relevant.
 
 {{firstName}},
 
-The part that's usually invisible: the accounts that churn had normal logins — they just weren't using the features that correlate with long-term value. Nobody caught it until renewal.
+The part that's usually invisible: churned accounts had normal logins. They just weren't using the features that correlate with long-term value. Nobody caught it until renewal.
 
-Zendesk stopped letting churn be a lagging indicator — and turned feature adoption into a forward signal for their renewal team. [verify: customer + result]
+Zendesk stopped letting churn be a lagging indicator. They turned feature adoption into a forward signal for their renewal team. [verify: customer + result]
 
 10 minutes this week?
 
@@ -119,9 +119,9 @@ I'll be direct — I work with CS leaders trying to move from reactive to proact
 
 Coupa's CS leadership had a retention problem: accounts were renewing on inertia, not on value. When they didn't renew, the team was caught flat-footed. [verify: customer]
 
-They used Pendo to connect adoption to renewal outcomes — and stopped being reactive. Churn dropped [verify: X]% in year one.
+They used Pendo to connect adoption to renewal outcomes and stopped being reactive. Churn dropped [verify: X]% in year one.
 
-Worth seeing how they structured it?
+Worth seeing how?
 
 [Name]
 

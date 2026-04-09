@@ -28,15 +28,15 @@
 
 {{firstName}},
 
-Every time a SaaS team ships an AI feature, support volume spikes 20–30% in the first 30 days. Users hit confusion, your team scrambles, and adoption metrics lag for weeks.
+Every AI feature launch spikes support volume. Users get confused, stop trying, and quietly churn. You find out weeks later when the adoption numbers don't add up.
 
-Pendo in-app guidance cuts that cycle. SkuVault reduced AI feature support tickets by [verify: X]% after their last release — without any engineering work. [verify: customer]
+SkuVault cut post-launch tickets by [verify: X]% with Pendo in-app guides. No engineering work required. [verify: customer]
 
-Want to see how their flow is built?
+Worth seeing their setup?
 
 [Name]
 
-> **Word count:** ~68 | **CTA type:** see how it works (specific)
+> **Word count:** ~52 | **CTA type:** see how it works (specific)
 
 ---
 
@@ -74,7 +74,7 @@ Building AI feature onboarding workflows — your work at {{company}} looks rele
 
 The drop-off usually happens at the same point: users try the feature, hit confusion, close the window. No support ticket. No feedback. They just stop.
 
-That's what makes it hard to see — and why aggregate adoption numbers lie. Pendo shows exactly where it's happening at the session level.
+That's what makes it hard to see. Aggregate adoption numbers don't show it. Pendo shows exactly where it's happening at the session level.
 
 Open to a quick demo?
 
@@ -117,11 +117,11 @@ Noticed {{company}} launched [AI feature/product]. Curious — are you seeing st
 
 {{firstName}},
 
-Toast's product team ran into this with their AI recommendation engine — users were activating but never completing the first meaningful action. Nobody knew where the friction was.
+Toast's product team had users activating on their AI recommendation engine but never completing the first meaningful action. Nobody knew where the friction was. [verify: customer]
 
-Session analytics helped them find the exact point. They patched the in-app flow and improved Day-7 retention by [verify: X]%. [verify: customer]
+Pendo session analytics found the exact drop-off point. They patched the in-app flow and Day-7 retention improved by [verify: X]%. [verify: result]
 
-Worth 15 minutes to see if the same applies at {{company}}?
+Worth 15 min?
 
 [Name]
 

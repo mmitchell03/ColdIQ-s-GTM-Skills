@@ -28,15 +28,15 @@
 
 {{firstName}},
 
-Companies shipping AI features to customers are seeing a new pattern: accounts adopt during onboarding, disengage from AI tools within 90 days, then come to renewal asking where the ROI is.
+Accounts adopt AI features during onboarding, disengage within 90 days, then come to renewal asking where the ROI is. Your team usually finds out in that conversation.
 
-Pendo Predict surfaces that disengagement before your team learns about it from the customer.
+Pendo Predict surfaces the disengagement before it gets to that point.
 
-Open to seeing what that looks like?
+Open to a look?
 
 [Name]
 
-> **Word count:** ~58 | **CTA type:** open question — vague but intrigue-first | **ATL rule:** strategic risk framing, no product details
+> **Word count:** ~47 | **CTA type:** open question | **ATL rule:** strategic risk framing, no product details
 
 ---
 
@@ -72,9 +72,9 @@ Working on AI-driven retention at {{company}} — your CS focus caught my attent
 
 {{firstName}},
 
-The thing that's hard to see: your churned accounts often had decent overall adoption — just not on the AI features that were supposed to justify the contract.
+The thing that's hard to see: churned accounts often had decent overall adoption. Just not on the AI features that were supposed to justify the contract.
 
-Loom's CS team stopped going into renewal conversations blind — AI adoption became part of the value story, not a gap in it. [verify: customer + result]
+Loom's CS team stopped going into renewal conversations blind. AI adoption became part of the value story, not a gap in it. [verify: customer + result]
 
 10 minutes to walk through how they built it?
 
@@ -117,11 +117,11 @@ I'll be direct — I work with CS leaders trying to make AI adoption part of the
 
 {{firstName}},
 
-Highspot's CS leadership faced this directly: accounts were adopting their platform, but not their AI-powered features. At renewal, customers were asking why they should keep paying for AI they weren't using. [verify: customer]
+Highspot's CS team had accounts adopting their platform but ignoring the AI features. At renewal, customers asked why they were still paying for AI they never used. [verify: customer]
 
-They used Pendo to make AI adoption part of the renewal story — and started seeing at-risk accounts 90 days before the conversation. [verify: result + metric]
+They used Pendo to make AI adoption part of the renewal story. Started seeing at-risk accounts 90 days before the conversation. [verify: result + metric]
 
-Worth comparing notes on how they structured it?
+Worth comparing notes?
 
 [Name]
 

@@ -28,15 +28,17 @@
 
 {{firstName}},
 
-Most CS managers I talk to spend 3–5 hours per account prepping for QBRs — manually pulling usage data from multiple tools, trying to stitch together a story.
+How long does QBR prep take your team?
 
-Pendo puts that data in one dashboard. LastPass's CS team cut QBR prep time by [verify: X]%. [verify: customer + CS use case]
+For most CS managers it's 3–5 hours per account. Manual pulls from multiple tools, trying to stitch it together.
 
-Worth a 15-minute look?
+Pendo puts it in one dashboard. LastPass's CS team cut prep time by [verify: X]%. [verify: customer + CS use case]
+
+15 min to see it?
 
 [Name]
 
-> **Word count:** ~55 | **CTA type:** specific time ask upfront
+> **Word count:** ~52 | **CTA type:** direct time ask
 
 ---
 
