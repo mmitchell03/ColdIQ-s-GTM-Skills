@@ -30,15 +30,15 @@
 
 How long does QBR prep take your team?
 
-For most CS managers it's 3–5 hours per account. Manual pulls from multiple tools, trying to stitch it together.
+For most CS managers it's 3–4 hours per account — pulling from multiple tools, still can't cleanly show a customer where they got value from what they paid for.
 
-Pendo puts it in one dashboard. LastPass's CS team cut prep time by [verify: X]%. [verify: customer + CS use case]
+Pendo Predict automates the risk signal. Leo handles the pre-call context. The prep time and the QBR conversation both change.
 
 15 min to see it?
 
 [Name]
 
-> **Word count:** ~52 | **CTA type:** direct time ask
+> **Word count:** ~62 | **CTA type:** direct time ask
 
 ---
 
@@ -76,15 +76,15 @@ CS operations and customer health tracking — your role at {{company}} caught m
 
 {{firstName}},
 
-The harder part isn't prep time — it's knowing which customers are at risk before they tell you.
+The harder part isn't prep time — it's knowing which accounts are at risk before they tell you.
 
-[Company — verify: CS health score use case]'s CS team built automated health scores in Pendo. At-risk accounts are flagged 90 days before renewal, not 30. CSMs stopped being surprised. [verify: customer + result]
+Pendo Predict flags them 6 months out from renewal — not 30 days — based on feature-level engagement, not just logins. Sends it to Salesforce and Slack. CSMs stopped being surprised.
 
 Open to a quick demo?
 
 [Name]
 
-> **Word count:** ~50 | **CTA type:** demo ask — different from Email 1 | **No transitional opener phrase**
+> **Word count:** ~55 | **CTA type:** demo ask — different from Email 1 | **No transitional opener phrase**
 
 ---
 

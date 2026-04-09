@@ -24,19 +24,19 @@
 ## Day 1 — Email 1
 
 **Framework:** Do the Maths / Short-Trigger  
-**Subject:** QBR prep + AI feature blind spots
+**Subject:** Can you show a customer what they got from your agent this year?
 
 {{firstName}},
 
-QBR prep usually runs 3–4 hours per account. Most of that is manual data pulls. And AI feature adoption is still the blind spot you can't fill.
+When a customer asks what they got from your agent this year — can you show them?
 
-Pendo surfaces that data automatically. [Company — verify: CS/QBR use case] cut prep time in half after rollout. [verify: customer + result]
+Most CS managers can't. Pendo Predict flags which accounts are heading toward that question 6 months before renewal. Leo pulls the context before the call — no dashboard digging.
 
 15-minute look?
 
 [Name]
 
-> **Word count:** ~48 | **CTA type:** direct time ask
+> **Word count:** ~52 | **CTA type:** direct time ask
 
 ---
 
@@ -72,15 +72,15 @@ Onboarding customers to new AI features — relevant work you're doing at {{comp
 
 {{firstName}},
 
-Worth knowing: churned accounts usually had normal logins on core features. They just never clicked into the AI tools. Nobody flagged it.
+The accounts that churn usually had normal logins. They just weren't having successful conversations with the agent — and nobody caught it.
 
-Zendesk's CS team built health scores specifically around AI feature usage. Changed how they run QBRs — CSMs started showing up with data, not assumptions.
+Pendo Predict picks that up 6 months early from usage patterns. Pushes it to Salesforce and Slack. CSMs stopped getting surprised at renewal.
 
 Thoughts on a quick call?
 
 [Name]
 
-> **Word count:** ~60 | **CTA type:** soft/casual — "thoughts on" phrasing | **No transitional opener phrase**
+> **Word count:** ~52 | **CTA type:** soft/casual — "thoughts on" phrasing | **No transitional opener phrase**
 
 ---
 
@@ -113,19 +113,19 @@ Curious — when customers aren't adopting AI features, how does your team typic
 ## Day 12 — Email 3 (New thread, new subject)
 
 **Framework:** Case Study Reference  
-**Subject:** How [Company] rebuilt AI onboarding for customers
+**Subject:** How Pushpay went from guessing to knowing
 
 {{firstName}},
 
-[Company — verify: CS AI onboarding use case]'s CS team had a familiar problem: customers were excited about AI features during sales, then fell off within 30 days. CSMs only found out at renewal. [verify: customer]
+Pushpay's CS team had customers who looked engaged — logging in, using the agent. But conversations were failing at the same point every time. Nobody saw it until Agent Analytics surfaced it.
 
-They used Pendo in-app guides and usage health scores to flip that. Time-to-first-value dropped [verify: X]%, and CSMs went from reactive to proactive. [verify: customer]
+Fixed the UX. Customers started completing tasks in under 10 seconds instead of 2 minutes.
 
 Worth a quick demo?
 
 [Name]
 
-> **Word count:** ~65 | **CTA type:** demo ask — different from previous emails
+> **Word count:** ~55 | **CTA type:** demo ask — different from previous emails
 
 ---
 

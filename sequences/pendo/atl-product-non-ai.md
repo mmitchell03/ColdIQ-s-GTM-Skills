@@ -24,19 +24,19 @@
 ## Day 1 — Email 1
 
 **Framework:** Leader Responsibilities  
-**Subject:** Which features actually drive renewals?
+**Subject:** Which features are actually keeping customers?
 
 {{firstName}},
 
-Build-vs-cut decisions happen every quarter. Without a clear read on which features are actually driving renewals, it's educated guessing.
+80% of features in most SaaS products are rarely or never used. The question at board level isn't what you shipped — it's which bets are actually keeping customers.
 
-Cox Automotive used Pendo to answer that at the roadmap level and changed how they talked about product investment with the board. [verify: customer + result]
+Pendo connects feature engagement to retention outcomes. Cox Automotive used it to change the conversation with their board entirely. [verify: customer + result]
 
 Worth a look at how they did it?
 
 [Name]
 
-> **Word count:** ~55 | **CTA type:** "worth a look" framing | **ATL rule:** board-level outcome, no product feature language
+> **Word count:** ~58 | **CTA type:** "worth a look" framing | **ATL rule:** board-level outcome, no product feature language
 
 ---
 
@@ -72,15 +72,15 @@ Roadmap prioritization and retention analytics — relevant territory for {{comp
 
 {{firstName}},
 
-The other piece: it's not just knowing which features drive retention. It's showing the board that the roadmap is connected to revenue. Not just usage.
+It's not just knowing which features are used. It's being able to show the board that the roadmap is connected to revenue — not just activity.
 
-Okta's product team used Pendo to build that narrative for exec reporting. Roadmap debates with leadership dropped significantly. [verify: customer + result]
+Okta's product team built that narrative with Pendo. Roadmap debates with leadership dropped significantly. [verify: customer + result]
 
 10 minutes this week?
 
 [Name]
 
-> **Word count:** ~58 | **CTA type:** specific time ask | **ATL rule:** board narrative framing | **No transitional opener phrase**
+> **Word count:** ~52 | **CTA type:** specific time ask | **ATL rule:** board narrative framing | **No transitional opener phrase**
 
 ---
 

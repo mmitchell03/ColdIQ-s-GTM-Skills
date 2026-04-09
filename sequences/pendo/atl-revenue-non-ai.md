@@ -24,19 +24,19 @@
 ## Day 1 — Email 1
 
 **Framework:** Challenge of Similar Companies + Loss Aversion  
-**Subject:** NRR and product adoption
+**Subject:** Churned accounts had normal logins
 
 {{firstName}},
 
-If NRR is below 110%, the gap is usually the same: customers aren't using the features that correlate with renewal. Your CS team doesn't know until it's too late.
+Churned accounts had normal logins. They just weren't using the features that correlate with staying — and nobody caught it until renewal.
 
-Highspot used Pendo to close that gap and improved NRR by [verify: X] points in two quarters. [verify: customer + result]
+Pendo Predict surfaces those accounts 6 months out and pushes the signal to Salesforce. Highspot improved NRR by [verify: X] points in two quarters using it. [verify: customer + result]
 
 Worth a call?
 
 [Name]
 
-> **Word count:** ~55 | **CTA type:** direct ask | **ATL rule:** NRR/revenue outcome framing
+> **Word count:** ~58 | **CTA type:** direct ask | **ATL rule:** NRR/revenue outcome framing
 
 ---
 
@@ -72,15 +72,15 @@ Retention analytics and CS strategy — your work at {{company}} looks relevant.
 
 {{firstName}},
 
-The part that's usually invisible: churned accounts had normal logins. They just weren't using the features that correlate with long-term value. Nobody caught it until renewal.
+Churn is a lagging indicator until you make it a leading one.
 
-Zendesk stopped letting churn be a lagging indicator. They turned feature adoption into a forward signal for their renewal team. [verify: customer + result]
+Pendo Predict reads usage patterns 6 months before renewal — not login frequency, feature-level engagement. Pushes the signal to your team in Salesforce. Zendesk used it to move from reactive to proactive. [verify: customer + result]
 
 10 minutes this week?
 
 [Name]
 
-> **Word count:** ~62 | **CTA type:** specific time ask | **ATL rule:** strategic outcome — no health score/CSM workflow language | **No transitional opener phrase**
+> **Word count:** ~55 | **CTA type:** specific time ask | **ATL rule:** strategic outcome — Salesforce integration is business-level | **No transitional opener phrase**
 
 ---
 

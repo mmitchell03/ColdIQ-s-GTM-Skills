@@ -24,19 +24,19 @@
 ## Day 1 — Email 1
 
 **Framework:** Leader Responsibilities  
-**Subject:** AI features ≠ AI adoption
+**Subject:** The blind spot after you ship the agent
 
 {{firstName}},
 
-Shipping AI fast is one thing. Knowing which features are actually driving renewals is another.
+Your product analytics tell you what users click. They can't tell you what users are trying to do with your agent — or where it's failing them.
 
-That gap usually shows up at contract time — when a customer asks where the ROI is. Pendo closes it 90 days early.
+That's a different kind of problem. Pendo Agent Analytics was built specifically for it.
 
-15 min to see what that looks like?
+15 min?
 
 [Name]
 
-> **Word count:** ~45 | **CTA type:** direct time ask | **ATL rule:** outcome language only — no product features, no operational detail
+> **Word count:** ~40 | **CTA type:** direct time ask | **ATL rule:** outcome language only — no product feature detail
 
 ---
 
@@ -74,15 +74,15 @@ Targeting AI feature adoption at {{company}} — worth connecting.
 
 {{firstName}},
 
-The accounts that churn usually look healthy right up until renewal. Normal logins, some activity. Just not on the AI features that were supposed to justify the contract value.
+When users hit a dead end with your agent, they don't tell you. They just stop.
 
-Okta caught that pattern 90 days before it became a problem and changed how they positioned AI at renewal. [verify: customer + result]
+Pendo tracks that signal — rage prompts, repeated rephrasing, conversations that end without resolution. Pushpay found users were abandoning after 3-4 prompts and had no idea until they looked. [verify: customer]
 
-10 minutes this week?
+10 min this week?
 
 [Name]
 
-> **Word count:** ~62 | **CTA type:** specific time ask | **ATL rule:** lead with business outcome, not mechanism | **No transitional opener phrase**
+> **Word count:** ~50 | **CTA type:** specific time ask | **ATL rule:** business outcome framing — no operational detail | **No transitional opener phrase**
 
 ---
 
@@ -115,19 +115,19 @@ Saw you've been expanding your AI product team. Curious — do you have a clear 
 ## Day 12 — Email 3 (New thread, new subject)
 
 **Framework:** Case Study Reference  
-**Subject:** How Lattice solved AI ROI at renewal
+**Subject:** How Pushpay fixed their agent drop-off
 
 {{firstName}},
 
-Lattice had AI features customers weren't adopting. No clear read on which ones were hurting renewal performance until it was too late. [verify: customer]
+Pushpay launched an agent for church leaders. Users were dropping off after 3-4 prompts. Nobody knew why until they looked at Agent Analytics.
 
-Pendo closed that gap. They started seeing retention risk 90 days early and changed the renewal conversation entirely. [verify: result + metric]
+Issue: a filter UX problem was rejecting valid queries. They fixed it. Task completion went from 90 seconds to under 10.
 
-Worth a look?
+What's happening in your agent that you don't know about yet?
 
 [Name]
 
-> **Word count:** ~68 | **CTA type:** "worth a look" | **ATL rule:** business outcome (retention risk, renewal conversation), not product mechanism
+> **Word count:** ~55 | **CTA type:** rhetorical question — no explicit ask, creates curiosity | **ATL rule:** business outcome (task completion, user trust) not mechanism
 
 ---
 

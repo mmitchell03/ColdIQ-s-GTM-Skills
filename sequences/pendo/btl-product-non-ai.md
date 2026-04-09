@@ -24,19 +24,19 @@
 ## Day 1 — Email 1
 
 **Framework:** Do the Maths  
-**Subject:** New user activation at {{company}}
+**Subject:** 80% of your product is used by fewer than 1 in 10 users
 
 {{firstName}},
 
-How long does it take a new user at {{company}} to hit their first meaningful outcome?
+80% of what's in your product is used by fewer than 1 in 10 users.
 
-Every week over two is churn baked in from day one. LastPass cut that window by [verify: X]% with Pendo in-app guides. No engineering sprint required. [verify: customer]
+Which features are actually keeping customers? LastPass used Pendo to close the activation gap — and generated $500K in new bookings from users who understood the product well enough to upgrade. [verify: customer]
 
 Worth seeing how?
 
 [Name]
 
-> **Word count:** ~52 | **CTA type:** see how it works (specific)
+> **Word count:** ~55 | **CTA type:** see how it works (specific)
 
 ---
 
@@ -72,15 +72,15 @@ Improving feature adoption and onboarding — interested in your setup at {{comp
 
 {{firstName}},
 
-The harder part: users who get stuck don't file a ticket. They just stop trying. No signal, no feedback. You find out from your 30-day retention number.
+Users who get stuck don't file a ticket. They just stop. No signal, no feedback. You find out from your 30-day retention number.
 
-SkuVault found 3 drop-off points they didn't know existed using session-level funnel analytics. Fixed all three in one sprint. [verify: customer + result]
+SkuVault found 3 drop-off points they didn't know existed using Pendo session analytics. Fixed all three in one sprint. [verify: customer + result]
 
 Worth a quick look?
 
 [Name]
 
-> **Word count:** ~62 | **CTA type:** "quick look" — lighter than Email 1 | **No transitional opener phrase**
+> **Word count:** ~55 | **CTA type:** "quick look" — lighter than Email 1 | **No transitional opener phrase**
 
 ---
 

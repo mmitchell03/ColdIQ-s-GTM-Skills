@@ -24,19 +24,19 @@
 ## Day 1 — Email 1
 
 **Framework:** Challenge of Similar Companies + Loss Aversion  
-**Subject:** The renewal conversation no one's ready for
+**Subject:** The renewal conversation you don't want to be surprised by
 
 {{firstName}},
 
-Accounts adopt AI features during onboarding, disengage within 90 days, then come to renewal asking where the ROI is. Your team usually finds out in that conversation.
+3 in 4 companies are deploying AI agents this year. 1 in 5 have any way to know if they're actually working.
 
-Pendo Predict surfaces the disengagement before it gets to that point.
+That gap shows up at renewal — when a customer asks what they got from the agent they've been paying for. Pendo Predict surfaces which accounts are heading there 6 months early.
 
 Open to a look?
 
 [Name]
 
-> **Word count:** ~47 | **CTA type:** open question | **ATL rule:** strategic risk framing, no product details
+> **Word count:** ~55 | **CTA type:** open question | **ATL rule:** strategic risk framing, no product details
 
 ---
 
@@ -72,15 +72,15 @@ Working on AI-driven retention at {{company}} — your CS focus caught my attent
 
 {{firstName}},
 
-The thing that's hard to see: churned accounts often had decent overall adoption. Just not on the AI features that were supposed to justify the contract.
+The accounts that don't renew usually look fine right up until they don't. Normal logins. Just not successful conversations with the agent.
 
-Loom's CS team stopped going into renewal conversations blind. AI adoption became part of the value story, not a gap in it. [verify: customer + result]
+Pendo Predict picks up that signal from usage patterns — 6 months before it becomes a conversation. Pushes it to Salesforce, not another dashboard your team has to check.
 
-10 minutes to walk through how they built it?
+10 min this week?
 
 [Name]
 
-> **Word count:** ~63 | **CTA type:** specific time ask | **ATL rule:** outcome framing — no QBR prep time, no operational detail | **No transitional opener phrase**
+> **Word count:** ~52 | **CTA type:** specific time ask | **ATL rule:** outcome framing — Salesforce integration is business-level, not operational detail | **No transitional opener phrase**
 
 ---
 
@@ -113,19 +113,19 @@ I'll be direct — I work with CS leaders trying to make AI adoption part of the
 ## Day 12 — Email 3 (New thread, new subject)
 
 **Framework:** Case Study Reference  
-**Subject:** How Highspot handles AI adoption at renewal
+**Subject:** Pendo Predict — 5% less churn, 15% higher NRR
 
 {{firstName}},
 
-Highspot's CS team had accounts adopting their platform but ignoring the AI features. At renewal, customers asked why they were still paying for AI they never used. [verify: customer]
+Companies using Pendo Predict see 5% less churn and 15% higher NRR on average. The mechanism: usage signals that flag at-risk accounts 6 months before they say anything.
 
-They used Pendo to make AI adoption part of the renewal story. Started seeing at-risk accounts 90 days before the conversation. [verify: result + metric]
+For accounts with an agent, the signal is whether conversations are landing — or failing. That's what shows up at renewal if nobody catches it first.
 
 Worth comparing notes?
 
 [Name]
 
-> **Word count:** ~72 | **CTA type:** "comparing notes" — collaborative framing | **ATL rule:** strategic outcome (early risk signal, renewal narrative) — no operational mechanism
+> **Word count:** ~62 | **CTA type:** "comparing notes" — collaborative framing | **ATL rule:** revenue outcome (churn, NRR) — no operational mechanism
 
 ---
 

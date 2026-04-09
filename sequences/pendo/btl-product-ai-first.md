@@ -24,19 +24,19 @@
 ## Day 1 — Email 1
 
 **Framework:** Do the Maths  
-**Subject:** AI launches → support spikes
+**Subject:** How many users tried your agent and never came back?
 
 {{firstName}},
 
-Every AI feature launch spikes support volume. Users get confused, stop trying, and quietly churn. You find out weeks later when the adoption numbers don't add up.
+How many users tried your agent last month and never came back?
 
-SkuVault cut post-launch tickets by [verify: X]% with Pendo in-app guides. No engineering work required. [verify: customer]
+You probably don't know — when they hit a dead end, they don't file a ticket. They just stop. Standard product analytics can't measure a conversation.
 
-Worth seeing their setup?
+Pendo Agent Analytics shows the exact exchanges where users give up. 15 min?
 
 [Name]
 
-> **Word count:** ~52 | **CTA type:** see how it works (specific)
+> **Word count:** ~52 | **CTA type:** direct time ask
 
 ---
 
@@ -72,15 +72,15 @@ Building AI feature onboarding workflows — your work at {{company}} looks rele
 
 {{firstName}},
 
-The drop-off usually happens at the same point: users try the feature, hit confusion, close the window. No support ticket. No feedback. They just stop.
+There's a metric called rage prompts — users who hit a wall with your agent: all-caps, repeated rephrasing, profanity in the chat.
 
-That's what makes it hard to see. Aggregate adoption numbers don't show it. Pendo shows exactly where it's happening at the session level.
+Pushpay found users were prompting 3-4 times then abandoning. Looked fine in aggregate. Not fine at the conversation level.
 
-Open to a quick demo?
+What does yours look like?
 
 [Name]
 
-> **Word count:** ~57 | **CTA type:** demo request | **No transitional opener phrase**
+> **Word count:** ~48 | **CTA type:** rhetorical question — creates curiosity | **No transitional opener phrase**
 
 ---
 
@@ -113,19 +113,19 @@ Noticed {{company}} launched [AI feature/product]. Curious — are you seeing st
 ## Day 12 — Email 3 (New thread, new subject)
 
 **Framework:** Case Study Reference  
-**Subject:** How Toast fixed AI feature drop-off
+**Subject:** How Pushpay cut task completion from 90 sec to under 10
 
 {{firstName}},
 
-Toast's product team had users activating on their AI recommendation engine but never completing the first meaningful action. Nobody knew where the friction was. [verify: customer]
+Pushpay's agent had decent usage numbers. Users kept dropping off after a few prompts — nobody knew why.
 
-Pendo session analytics found the exact drop-off point. They patched the in-app flow and Day-7 retention improved by [verify: X]%. [verify: result]
+Agent Analytics found it: a filter UX issue was rejecting valid queries. They fixed the labeling. Task completion went from 90 seconds to under 10.
 
-Worth 15 min?
+Worth seeing what they found?
 
 [Name]
 
-> **Word count:** ~65 | **CTA type:** time ask with a conditional hook — different from previous emails
+> **Word count:** ~52 | **CTA type:** "worth seeing" — different from prior emails
 
 ---
 
